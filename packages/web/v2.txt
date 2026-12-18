@@ -1,0 +1,3 @@
+Compass Web v2
+depends_on=core-v2
+panels=graph,logs

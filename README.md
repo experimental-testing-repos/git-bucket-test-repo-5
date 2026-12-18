@@ -23,6 +23,6 @@ Compass Task Runner is a fictional 5-package monorepo for orchestrating local an
 ## Runtime Configuration
 
 Default runtime behavior is controlled by `packages/core/config.json`:
-- Max retries: 3
-- Default timeout: 30000ms
+- Max retries: 5 (adaptive)
+- Default timeout: 35000ms
 - Schema version: 1

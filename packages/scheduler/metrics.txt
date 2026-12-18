@@ -1,1 +1,2 @@
 metrics_format=prometheus
+endpoint=/metrics

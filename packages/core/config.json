@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "maxRetries": 3,
-  "defaultTimeoutMs": 30000,
+  "maxRetries": 2,
+  "defaultTimeoutMs": 60000,
   "concurrency": 4,
   "logLevel": "info"
 }

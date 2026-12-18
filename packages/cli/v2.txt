@@ -1,0 +1,2 @@
+Compass CLI v2
+depends_on=core-v2

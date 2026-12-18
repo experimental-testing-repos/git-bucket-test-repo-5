@@ -1,0 +1,2 @@
+Compass Core v2
+status=ready

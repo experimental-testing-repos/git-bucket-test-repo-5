@@ -1,2 +1,2 @@
 Compass Core v2
-status=draft
+status=ready
